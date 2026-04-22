@@ -1,0 +1,6 @@
+matplotlib==3.10.8
+numpy==2.4.4
+Pillow==12.2.0
+tenseal==0.3.16
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
